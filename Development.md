@@ -1,0 +1,71 @@
+# Installation
+
+## Requirements
+* [R](https://cran.r-project.org/)
+* [RStudio](https://www.rstudio.com/)
+* [Git](https://git-scm.com/download/)
+
+## Setup
+1. Fork the [cytotools repository](https://github.com/cytomining/cytotools/)
+1. Clone the project:
+    ```
+    git clone git@github.com:USERNAME/cytotools.git
+    ```
+1. In RStudio, create a new project in this directory
+1. Install `devtools`:
+    ```
+    install.packages("devtools")
+    ```
+1. Install dependencies:
+    ```
+    devtools::install_dev_deps(".")
+    ```
+
+# Lint
+
+1. Lint the package:
+    ```
+    lintr::lint_package()
+    ```
+1. Address warnings
+1. Iterate until no warnings
+
+# Test
+
+1. Test the package  (or using the RStudio shortcut for your OS):
+    ```
+    devtools::test()
+    ```
+1. To test a specific file (e.g. `test-aggregate.R`):
+    ```
+    devtools::test(filter = "aggregate")
+    ```
+
+# Document
+
+1. Build the documentation (or using the RStudio shortcut for your OS):
+    ```
+    devtools::document()
+    ```
+1. (Optional) Build the pkgdown website:
+    ```
+    pkgdown::build_site()
+    ```
+
+# Build
+
+1. Build the package (or using the RStudio shortcut for your OS):
+    ```
+    devtools::build()
+    ```
+1. To test a specific file (e.g. `test-aggregate.R`):
+    ```
+    devtools::test(filter = "aggregate")
+    ```
+
+# Check
+
+1. Check the package (or using the RStudio shortcut for your OS):
+    ```
+    devtools::check()
+    ```
