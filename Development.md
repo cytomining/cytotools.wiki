@@ -21,6 +21,13 @@
     devtools::install_dev_deps(".")
     ```
 
+# Style
+
+1. Style the package:
+   ```
+   styler::style_pkg()
+   ```
+
 # Lint
 
 1. Lint the package:
